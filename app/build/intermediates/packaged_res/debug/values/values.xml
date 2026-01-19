@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <string name="app_name">Lab10 OkHttp Retrofit</string>
+    <string name="image_content_desc">Imagine descarcata</string>
+    <string name="image_section_title">Imagine din JSON (OkHttp)</string>
+    <string name="image_status_error">Nu am putut incarca imaginea.</string>
+    <string name="image_status_idle">Apasa pentru a incarca o imagine.</string>
+    <string name="image_status_loaded">Imagine incarcata.</string>
+    <string name="image_status_loading">Se incarca imaginea...</string>
+    <string name="load_image_button">Incarca imagine</string>
+    <string name="translate_button">Traduce</string>
+    <string name="translation_hint">Text in engleza</string>
+    <string name="translation_placeholder">Rezultatul va aparea aici.</string>
+    <string name="translation_status_done">Traducere finalizata.</string>
+    <string name="translation_status_error">Eroare la traducere.</string>
+    <string name="translation_status_idle">Introdu un text si apasa Traduce.</string>
+    <string name="translation_status_loading">Se traduce...</string>
+    <string name="translation_status_missing_key">Lipseste cheia RapidAPI. Adauga RAPIDAPI_KEY in local.properties.</string>
+    <string name="translator_section_title">Translator EN-RO (Retrofit + RapidAPI)</string>
+    <style name="Theme.Lab10" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>

@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+id contentLayout
+id imagePreview
+id imageProgress
+id imageStatus
+id imageTitle
+id inputText
+id loadImageButton
+id rootScroll
+id translateButton
+id translatedText
+id translationProgress
+id translationStatus
+id translatorTitle
+layout activity_main
+string app_name
+string image_content_desc
+string image_section_title
+string image_status_error
+string image_status_idle
+string image_status_loaded
+string image_status_loading
+string load_image_button
+string translate_button
+string translation_hint
+string translation_placeholder
+string translation_status_done
+string translation_status_error
+string translation_status_idle
+string translation_status_loading
+string translation_status_missing_key
+string translator_section_title
+style Theme.Lab10

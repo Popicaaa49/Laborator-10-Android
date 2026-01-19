@@ -1,0 +1,53 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
+
+def localProps = new Properties()
+def localPropsFile = rootProject.file("local.properties")
+if (localPropsFile.exists()) {
+    localPropsFile.withInputStream { stream -> localProps.load(stream) }
+}
+def rapidApiKey = localProps.getProperty("RAPIDAPI_KEY", "")
+def rapidApiHost = localProps.getProperty("RAPIDAPI_HOST", "google-translator9.p.rapidapi.com")
+def sanitize = { value -> value.replace("\\", "\\\\").replace("\"", "\\\"") }
+
+android {
+    namespace "com.example.lab10"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.lab10"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        buildConfigField "String", "RAPIDAPI_KEY", "\"${sanitize(rapidApiKey)}\""
+        buildConfigField "String", "RAPIDAPI_HOST", "\"${sanitize(rapidApiHost)}\""
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+}
+
+dependencies {
+    implementation "androidx.core:core-ktx:1.12.0"
+    implementation "androidx.appcompat:appcompat:1.6.1"
+    implementation "androidx.constraintlayout:constraintlayout:2.1.4"
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:2.7.0"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3"
+    implementation "com.squareup.okhttp3:okhttp:4.12.0"
+    implementation "com.squareup.retrofit2:retrofit:2.11.0"
+    implementation "com.squareup.retrofit2:converter-gson:2.11.0"
+}
